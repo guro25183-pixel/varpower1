@@ -12,4 +12,4 @@ jobs:
       - run: unzip -o '*.zip'
       - run: gradle -p varpower1 build --stacktrace
       - uses: actions/upload-artifact@v4
-        with: { name: varpower-jar, path: varpower1/build/libs/*.jar }
+        with: { name: varpower1-jar, path: varpower1/build/libs/*.jar }
